@@ -4,11 +4,162 @@
   &lt;meta charset=&quot;UTF-8&quot;&gt;
   &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
   &lt;title&gt;Hause Romarthnao - Minimalista Assimétrico&lt;/title&gt;
-  &lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;
+  &lt;style&gt;
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.logo {
+  width: 50px;
+}
+
+.hero {
+  position: relative;
+  height: 80vh;
+  overflow: hidden;
+}
+
+.hero video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+  color: #fff;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.hero-content h1 {
+  font-size: 3em;
+  margin: 0;
+}
+
+.hero-content p {
+  font-size: 1.5em;
+}
+
+.section {
+  padding: 50px 20px;
+}
+
+.portfolio {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.card {
+  width: 30%;
+  margin-bottom: 20px;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.prices table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.prices th, .prices td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.testimonials {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.testimonial {
+  width: 60%;
+  margin: 20px 0;
+  background: #fff;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact a {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #25D366;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Asymmetric touches */
+.portfolio .card:nth-child(odd) {
+  transform: translateY(20px);
+}
+
+.hero-content {
+  left: 5%;
+}
+
+/* Mobile responsive bulletproof */
+@media (max-width: 768px) {
+  .card {
+    width: 100%;
+  }
+  .testimonial {
+    width: 100%;
+  }
+  .hero-content {
+    left: 5%;
+    text-align: center;
+  }
+  .hero-content h1 {
+    font-size: 2em;
+  }
+  .hero-content p {
+    font-size: 1em;
+  }
+  .section {
+    padding: 30px 10px;
+  }
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+  &lt;/style&gt;
 &lt;/head&gt;
 &lt;body&gt;
   &lt;header&gt;
-    &lt;img src=&quot;logo.svg&quot; alt=&quot;HR Logo&quot; class=&quot;logo&quot;&gt;
+    &lt;img src=&quot;data:image/svg+xml;base64,Jmx0O3N2ZyB4bWxucz0mcXVvdDtodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyZxdW90OyB2aWV3Qm94PSZxdW90OzAgMCAxMDAgMTAwJnF1b3Q7Jmd0OwogICZsdDtyZWN0IHdpZHRoPSZxdW90OzEwMCZxdW90OyBoZWlnaHQ9JnF1b3Q7MTAwJnF1b3Q7IGZpbGw9JnF1b3Q7bm9uZSZxdW90Oy8mZ3Q7CiAgJmx0O3RleHQgeD0mcXVvdDsxMCZxdW90OyB5PSZxdW90OzcwJnF1b3Q7IGZvbnQtZmFtaWx5PSZxdW90O0FyaWFsLCBzYW5zLXNlcmlmJnF1b3Q7IGZvbnQtc2l6ZT0mcXVvdDs2MCZxdW90OyBmaWxsPSZxdW90OyMwMDAmcXVvdDsgZm9udC13ZWlnaHQ9JnF1b3Q7Ym9sZCZxdW90OyZndDtIUiZsdDsvdGV4dCZndDsKJmx0Oy9zdmcmZ3Q7&quot; alt=&quot;HR Logo&quot; class=&quot;logo&quot;&gt;
     &lt;h1&gt;Hause Romarthnao&lt;/h1&gt;
   &lt;/header&gt;
 
